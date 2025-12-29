@@ -1,0 +1,5 @@
+sample_size: 129
+total_commands: 79
+total_queries: 50
+slowest_operation: record_progress (15.60 ms)
+fastest_operation: student_detail (0.13 ms)
